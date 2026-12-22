@@ -1,0 +1,1 @@
+export const SAMPLE_JSON = `{"name":"json-formatter","version":"1.0.0","private":false,"author":{"name":"Talha Faisal","url":"https://talhaf.com"},"keywords":["json","formatter","validator","vue"],"scripts":{"dev":"vite","build":"vue-tsc -b && vite build"},"stats":{"stars":128,"coverage":97.5,"deprecated":null},"empty":{"object":{},"array":[]}}`
