@@ -2,9 +2,35 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>json-formatter</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#10b981" />
+    <title>JSON Formatter &amp; Validator – Free Online Tool</title>
+    <meta
+      name="description"
+      content="Free online JSON formatter, validator and minifier. Beautify, validate and explore JSON instantly. Everything runs in your browser – your data never leaves your device."
+    />
+    <meta name="author" content="Talha Faisal" />
+    <link rel="canonical" href="https://json.talhaf.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://json.talhaf.com/" />
+    <meta property="og:title" content="JSON Formatter &amp; Validator" />
+    <meta
+      property="og:description"
+      content="Beautify, validate and minify JSON in your browser. Fast, private and free."
+    />
+    <meta name="twitter:card" content="summary" />
+    <script>
+      try {
+        var saved = localStorage.getItem('json-theme')
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.classList.add('dark')
+        }
+      } catch (e) {
+        /* ignore */
+      }
+    </script>
   </head>
   <body>
     <div id="app"></div>
