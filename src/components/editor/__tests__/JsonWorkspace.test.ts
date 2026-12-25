@@ -43,4 +43,14 @@ describe('JsonWorkspace', () => {
     await findButton(wrapper, 'Sample').trigger('click')
     expect(findButton(wrapper, 'Copy').attributes('disabled')).toBeUndefined()
   })
+
+  it('colours the output by token type', async () => {
+    const wrapper = mount(JsonWorkspace)
+    await findButton(wrapper, 'Sample').trigger('click')
+
+    expect(wrapper.find('.tok-key').exists()).toBe(true)
+    expect(wrapper.find('.tok-string').exists()).toBe(true)
+    expect(wrapper.find('.tok-number').exists()).toBe(true)
+    expect(wrapper.find('.tok-keyword').exists()).toBe(true)
+  })
 })

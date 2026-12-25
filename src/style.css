@@ -41,3 +41,48 @@
     color-scheme: dark;
   }
 }
+
+:root {
+  --json-key: #0369a1;
+  --json-string: #047857;
+  --json-number: #b45309;
+  --json-keyword: #6d28d9;
+  --json-punctuation: #64748b;
+  --json-invalid: #dc2626;
+}
+
+.dark {
+  --json-key: #7dd3fc;
+  --json-string: #6ee7b7;
+  --json-number: #fcd34d;
+  --json-keyword: #c4b5fd;
+  --json-punctuation: #94a3b8;
+  --json-invalid: #f87171;
+}
+
+.tok-key {
+  color: var(--json-key);
+}
+
+.tok-string {
+  color: var(--json-string);
+}
+
+.tok-number {
+  color: var(--json-number);
+}
+
+.tok-keyword {
+  color: var(--json-keyword);
+  font-weight: 600;
+}
+
+.tok-punctuation {
+  color: var(--json-punctuation);
+}
+
+.tok-invalid {
+  color: var(--json-invalid);
+  text-decoration: underline wavy;
+  text-underline-offset: 3px;
+}
