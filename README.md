@@ -20,6 +20,7 @@ Built with **Vue 3**, **TypeScript** and **Tailwind CSS**, with no UI component 
 - **Dark and light themes**, following the system preference and remembered between visits
 - **Keyboard friendly**: `Ctrl+Enter` / `Cmd+Enter` formats, with accessible labels and live status updates
 - **Private by design**: your JSON never leaves the browser
+- **Syntax highlighting** for keys, strings, numbers and keywords, in both light and dark themes
 
 ## Tech stack
 

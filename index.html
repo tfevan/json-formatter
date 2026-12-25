@@ -3,23 +3,143 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="theme-color" content="#10b981" />
-    <title>JSON Formatter &amp; Validator – Free Online Tool</title>
+
+    <title>JSON Formatter &amp; Validator – Free Online JSON Beautifier</title>
     <meta
       name="description"
-      content="Free online JSON formatter, validator and minifier. Beautify, validate and explore JSON instantly. Everything runs in your browser – your data never leaves your device."
+      content="Free online JSON formatter and validator. Beautify, minify and validate JSON with exact error line and column. Fast, private, runs in your browser."
     />
     <meta name="author" content="Talha Faisal" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
     <link rel="canonical" href="https://json.talhaf.com/" />
+
+    <meta name="theme-color" content="#10b981" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#020617" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="JSON Formatter" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:url" content="https://json.talhaf.com/" />
-    <meta property="og:title" content="JSON Formatter &amp; Validator" />
+    <meta
+      property="og:title"
+      content="JSON Formatter &amp; Validator – Free Online JSON Beautifier"
+    />
     <meta
       property="og:description"
-      content="Beautify, validate and minify JSON in your browser. Fast, private and free."
+      content="Beautify, minify and validate JSON with exact error line and column. Fast, private and free."
     />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content="https://json.talhaf.com/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="JSON Formatter and Validator with a formatted JSON example"
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="JSON Formatter &amp; Validator – Free Online JSON Beautifier"
+    />
+    <meta
+      name="twitter:description"
+      content="Beautify, minify and validate JSON with exact error line and column. Fast, private and free."
+    />
+    <meta name="twitter:image" content="https://json.talhaf.com/og-image.png" />
+    <meta
+      name="twitter:image:alt"
+      content="JSON Formatter and Validator with a formatted JSON example"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "JSON Formatter & Validator",
+        "url": "https://json.talhaf.com/",
+        "description": "Free online JSON formatter, validator and minifier that runs entirely in your browser.",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "inLanguage": "en",
+        "image": "https://json.talhaf.com/og-image.png",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "featureList": [
+          "Format and beautify JSON",
+          "Minify JSON",
+          "Validate JSON with exact error line and column",
+          "Sort object keys",
+          "Syntax highlighting with light and dark themes",
+          "Upload or drag and drop JSON files"
+        ],
+        "author": { "@type": "Person", "name": "Talha Faisal", "url": "https://talhaf.com" }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I format JSON online?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Paste your JSON into the input editor and click Format, or press Ctrl+Enter. The formatted result appears next to it, ready to copy or download."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my JSON uploaded to a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Everything runs in your browser, so your JSON never leaves your device and nothing is stored or logged."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the JSON validator show errors?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It reports the exact line and column of the first syntax error, highlights that line in the editor and explains what it expected, such as a missing comma or a trailing comma."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between Format and Minify?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Format adds indentation and line breaks to make JSON easy to read. Minify removes all unnecessary whitespace to make it as small as possible."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does Sort keys do?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It sorts object keys alphabetically at every level. Formatting and minifying keep numbers exactly as written, but with Sort keys turned on, integers larger than 9007199254740991 can lose precision."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I open large JSON files?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you can load files up to 10 MB. Syntax colouring is switched off for very large input, over 300,000 characters, to keep the editor fast."
+            }
+          }
+        ]
+      }
+    </script>
+
     <script>
       try {
         var saved = localStorage.getItem('json-theme')
@@ -34,6 +154,13 @@
   </head>
   <body>
     <div id="app"></div>
+    <noscript>
+      <h1>JSON Formatter &amp; Validator</h1>
+      <p>
+        Free online tool to beautify, minify and validate JSON. It runs in your browser and needs
+        JavaScript, so please enable it to use the formatter.
+      </p>
+    </noscript>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

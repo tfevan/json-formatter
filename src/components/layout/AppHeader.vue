@@ -18,9 +18,7 @@ const { isDark, toggleDarkMode } = useDarkMode()
           { }
         </div>
         <div class="leading-tight">
-          <h1 class="text-base font-semibold text-surface-900 dark:text-surface-0">
-            JSON Formatter
-          </h1>
+          <p class="text-base font-semibold text-surface-900 dark:text-surface-0">JSON Formatter</p>
           <p class="text-xs text-surface-500 dark:text-surface-400">
             Format, validate &amp; explore
           </p>
